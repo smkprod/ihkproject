@@ -1,0 +1,24 @@
+# Build
+bin/
+obj/
+dist/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Local data
+src/ExpenseClaims.Api/expenseclaims.db
+storage/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+tmp_patch_test/
+.dotnet/
+~$*.docx

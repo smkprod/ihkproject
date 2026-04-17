@@ -1,0 +1,6 @@
+@ExpenseClaims.Api_HostAddress = http://localhost:5187
+
+GET {{ExpenseClaims.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

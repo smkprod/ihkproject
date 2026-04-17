@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ExpenseClaims.Api/ExpenseClaims.Api.csproj" />
+    <Project Path="src/ExpenseClaims.Application/ExpenseClaims.Application.csproj" />
+    <Project Path="src/ExpenseClaims.Domain/ExpenseClaims.Domain.csproj" />
+    <Project Path="src/ExpenseClaims.Infrastructure/ExpenseClaims.Infrastructure.csproj" />
+  </Folder>
+</Solution>
